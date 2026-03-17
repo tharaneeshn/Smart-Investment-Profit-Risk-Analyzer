@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Investment Profit & Risk Analyzer</title>
+    <meta name="description" content="Calculate compound interest, view risk charts, and get portfolio recommendations dynamically based on your financial inputs.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Smart Investment Analyzer</h1>
+            <p>Optimize your portfolio with data-driven insights</p>
+        </header>
+
+        <div class="main-content">
+            <!-- Input Section -->
+            <section class="glass-panel input-section">
+                <h2>Investment Parameters</h2>
+                <div class="input-group">
+                    <label for="initial-investment">Initial Investment Amount (₹)</label>
+                    <input type="number" id="initial-investment" placeholder="e.g. 50000" min="0">
+                </div>
+                <div class="input-group">
+                    <label for="monthly-sip">Monthly SIP Amount (₹)</label>
+                    <input type="number" id="monthly-sip" placeholder="e.g. 1000" min="0">
+                </div>
+                <div class="input-group">
+                    <label for="duration">Investment Duration (Years)</label>
+                    <input type="number" id="duration" placeholder="e.g. 10" min="1">
+                </div>
+                <button id="calculate-btn" class="glow-btn">Analyze Investments</button>
+            </section>
+
+            <!-- Results Section (Hidden initially) -->
+            <section class="results-section hidden" id="results">
+                
+                <h2 class="section-title">1. Investment Returns</h2>
+                <div class="cards-grid" id="returns-grid">
+                    <!-- Cards injected by JS -->
+                </div>
+
+                <h2 class="section-title">2. Risk Levels & Scores</h2>
+                <div class="glass-container" id="risk-container">
+                    <!-- Progress bars injected by JS -->
+                </div>
+
+                <h2 class="section-title">3. Break-even Analysis (Years to Double)</h2>
+                <div class="cards-grid" id="breakeven-grid">
+                    <!-- Cards injected by JS -->
+                </div>
+
+                <div class="highlight-panel">
+                    <h2 class="section-title-center">4. Best Investment Option</h2>
+                    <p id="best-option" class="best-option-text"></p>
+                </div>
+
+                <h2 class="section-title">5. Portfolio Recommendation</h2>
+                <div class="glass-container" id="portfolio-container">
+                    <!-- Portfolio logic JS -->
+                </div>
+            </section>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
